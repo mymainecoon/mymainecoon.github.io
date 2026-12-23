@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Maine Coon: Real Cat Care</title>
+<meta name="description" content="Care for two real Maine Coons, Bendy and Inky. Not AI: every cuddle, game and nap is a real video.">
+<meta property="og:title" content="My Maine Coon: Real Cat Care">
+<meta property="og:description" content="Two real Maine Coons, not AI. Every cuddle, game and nap is a real video.">
+<meta property="og:image" content="img/share.jpg">
+<meta name="theme-color" content="#f5a25d">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;font-weight:700;src:url(fonts/nunito-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-800.woff2) format("woff2");font-display:swap}
+:root{--ink:#2a180c;--or:#f5a25d;--or2:#fbd8b4;--li:#c9bdf0;--li2:#ede8fc;--ye:#ffd36b;--cr:#fff6ec}
+*{box-sizing:border-box;margin:0}
+body{font:700 17px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cr)}
+h1,h2{font-family:"Bagel Fat One",Nunito,sans-serif;font-weight:400;line-height:1.08;letter-spacing:.2px}
+h1{font-size:clamp(40px,8vw,64px)}h2{font-size:clamp(30px,5.5vw,42px);margin-bottom:14px}
+a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+.hero{background:var(--or);padding:36px 0 64px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;margin-bottom:28px}
+.brand img{width:48px;height:48px;border-radius:14px;border:3px solid var(--ink);background:#fff;box-shadow:0 2px 6px #2a180c33}
+.lead{font-size:20px;margin:16px 0 26px;max-width:30em}
+.play{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;border-radius:16px;padding:12px 22px 12px 16px;font-weight:800;font-size:18px}
+.play small{display:block;font-size:12px;font-weight:700;opacity:.8;line-height:1}
+.play[aria-disabled=true]{opacity:.85;cursor:default}
+.note{font-size:14px;margin-top:12px;opacity:.85}
+.frame{position:relative;aspect-ratio:1;border:10px solid var(--ink);border-radius:46px;background:var(--ink);overflow:visible;max-width:420px;justify-self:center;width:100%;margin-top:34px}
+.frame>svg{position:absolute;left:4%;width:92%;top:-46px;height:62px;z-index:0}
+.frame video,.frame img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:36px;display:block}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cat{border-radius:28px;padding:22px;display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center}
+.cat img{width:132px;height:132px;border-radius:24px;object-fit:cover}
+.cat h3{font-family:"Bagel Fat One",sans-serif;font-weight:400;font-size:28px}
+.cat em{font-style:normal;font-size:14px;font-weight:800;background:#fff8;border-radius:99px;padding:2px 10px;display:inline-block;margin:2px 0 8px}
+.bendy{background:var(--or2)}.inky{background:var(--li2)}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 34px}
+.feat{background:#fff;border-radius:22px;padding:18px}
+.feat b{display:block;font-size:19px;margin-bottom:4px}
+.feat p{font-size:15px;font-weight:700;opacity:.85}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shots img{width:220px;flex:none;border-radius:20px;scroll-snap-align:start;box-shadow:0 6px 18px #2a180c22}
+.story{background:var(--li)}.story .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.story img{width:100%;border-radius:30px}
+.story p{font-size:19px;margin-bottom:12px}
+.price{background:var(--ye)}
+.price ul{list-style:none;padding:0;display:grid;gap:10px;font-size:19px}
+.price li::before{content:"✓";display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--ye);font-size:15px;margin-right:12px}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+.social a{background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:10px 20px;font-weight:800}
+footer{background:var(--ink);color:#fff;padding:36px 0;font-size:15px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{margin-right:18px}
+@media (max-width:760px){.hero .w,.story .w,.cats{grid-template-columns:1fr}.feats{grid-template-columns:1fr 1fr}.frame{max-width:330px;margin-top:40px}.cat{grid-template-columns:96px 1fr}.cat img{width:96px;height:96px}section{padding:48px 0}}
+@media (prefers-reduced-motion:reduce){.frame video{display:none}.frame .still{display:block}}
+.frame .still{display:none}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="w">
+    <div>
+      <div class="brand"><img src="img/icon.png" alt="">My Maine Coon</div>
+      <h1>Two real cats. Not AI.</h1>
+      <p class="lead">Care for Bendy and Inky, two real Maine Coons. No drawn or AI-generated cats: every cuddle, game and nap in the game is a real video of them.</p>
+      <!-- When the game is live: set href to the Google Play link and remove aria-disabled -->
+      <a class="play" id="play" href="#" aria-disabled="true"><svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M2 1.5 15.5 14 2 26.5Z" fill="#34d399"/><path d="M2 1.5 19.5 11.3 15.5 14Z" fill="#60a5fa"/><path d="M2 26.5 19.5 16.7 15.5 14Z" fill="#f87171"/><path d="M19.5 11.3 24 14l-4.5 2.7-4-2.7Z" fill="#fbbf24"/></svg><span><small>Coming soon to</small>Google Play</span></a>
+      <p class="note">Free to play on Android. No account needed.</p>
+    </div>
+    <div class="frame"><svg aria-hidden="true" viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M8 60 26 2Q28-3 33 1L92 48V60ZM292 60 274 2Q272-3 267 1L208 48V60Z" fill="#2a180c"/><path d="M26 60 34 20 68 50V60ZM274 60 266 20 232 50V60Z" fill="#fbd8b4"/></svg>
+      <video src="img/hero.webm" poster="img/hero.jpg" autoplay muted loop playsinline aria-label="Bendy and Inky together"></video>
+      <img class="still" src="img/hero.jpg" alt="Bendy and Inky together">
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="w">
+    <h2>Meet the cats</h2>
+    <div class="cats">
+      <div class="cat bendy"><img src="img/bendy-portrait.webp" alt="Bendy, a brown tabby Maine Coon"><div><h3>Bendy</h3><em>Tabby queen</em><p>A brown tabby with a calculating face. She owns the place, and she knows it.</p></div></div>
+      <div class="cat inky"><img src="img/inky.webp" alt="Inky, a black Maine Coon"><div><h3>Inky</h3><em>Shadow king</em><p>Black, wild and very silly. Steals chess pieces. Sleeps in the sink.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w">
+    <h2>What you do</h2>
+    <div class="feats">
+      <div class="feat"><b>Pet with your finger</b><p>Slide across the screen and the cuddle begins. Your phone purrs along.</p></div>
+      <div class="feat"><b>Daily care</b><p>Food, water, brushing and a clean litter box. Nothing bad ever happens if you skip a day.</p></div>
+      <div class="feat"><b>Collect moments</b><p>More than 100 real videos to unlock, plus a photo puzzle every day.</p></div>
+      <div class="feat"><b>Two cozy games</b><p>Match blocks while a cat naps, or catch the treats that fall.</p></div>
+    </div>
+    <div class="shots" tabindex="0" aria-label="Screens from the game">
+      <img src="img/screen-1.webp" alt="Home screen with Bendy" loading="lazy">
+      <img src="img/screen-2.webp" alt="Petting Bendy with a finger" loading="lazy">
+      <img src="img/screen-3.webp" alt="Bendy and Inky playing" loading="lazy">
+      <img src="img/screen-4.webp" alt="Inky playing chess" loading="lazy">
+      <img src="img/screen-5.webp" alt="The blocks game" loading="lazy">
+      <img src="img/screen-6.webp" alt="Brushing Bendy" loading="lazy">
+      <img src="img/screen-7.webp" alt="Fresh water for the cats" loading="lazy">
+      <img src="img/screen-8.webp" alt="The album of real moments" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="w">
+    <img src="img/both-face.webp" alt="Bendy and Inky side by side" loading="lazy">
+    <div>
+      <h2>Made by the person who feeds them</h2>
+      <p>Bendy and Inky live together in a real home. Every video in the game was filmed with a phone, on ordinary days: breakfast, naps, a string at the window.</p>
+      <p>No AI, no drawings. Every cat you see in the game, every video and every photo, is really them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="price">
+  <div class="w">
+    <h2>Honest and simple</h2>
+    <ul>
+      <li>Free to play, with Bendy or Inky</li>
+      <li>The second cat moves in with coins from playing, or with one payment of €2.99</li>
+      <li>Real cats, filmed at home. No AI</li><li>No ads, no subscription, nothing else sold</li>
+      <li>Your progress stays on your phone</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>Follow the cats</h2>
+    <p style="margin-bottom:16px">Daily moments from Bendy and Inky, long before they reach the game.</p>
+    <!-- Add the real profile links when the accounts exist -->
+    <div class="social"><a href="#">TikTok</a><a href="#">Instagram</a><a href="#">YouTube</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div><a href="privacy.html">Privacy policy</a><a href="mailto:CONTACT_EMAIL">Contact</a></div>
+    <div>© 2026 My Maine Coon</div>
+  </div>
+</footer>
+<script>document.getElementById('play').addEventListener('click',e=>{if(e.currentTarget.getAttribute('aria-disabled')==='true')e.preventDefault()})</script>
+</body>
+</html>
